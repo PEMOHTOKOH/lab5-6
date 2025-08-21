@@ -1,9 +1,6 @@
 package edu.nure.mjt.lab5and6bankspring.model;
-
 import lombok.Data;
-
 import java.time.LocalDateTime;
-
 @Data
 public class TransactionDto {
     //Поля з даними про транзакцію: номер транзакції, рахунки, між якими відбувся переказ коштів,

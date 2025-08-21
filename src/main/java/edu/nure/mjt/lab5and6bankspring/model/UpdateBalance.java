@@ -6,11 +6,8 @@ import lombok.Data;
 @Data
 //Клас об'єкту фінансової операції поповнення банк рахунку або зняття грошей з нього
 public class UpdateBalance {
-
     //Поле id банк. акаунту клієнта, на якому буде оновлено баланс
     private Long accountId;
-
     //Сума для оновлення балансу
     private double amount;
-
 }

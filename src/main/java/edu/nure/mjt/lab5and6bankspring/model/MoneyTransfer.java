@@ -1,6 +1,4 @@
 package edu.nure.mjt.lab5and6bankspring.model;
-
-
 import lombok.Data;
 
 @Data
